@@ -2,43 +2,13 @@ import Navigation from "@/components/Navigation";
 import Hero from "@/components/Hero";
 import ProfileCard from "@/components/ProfileCard";
 import Pricing from "@/components/Pricing";
+import { profiles } from "@/constants/data";
 
 const Index = () => {
-  // Sample profiles data
-  const profiles = [
-    {
-      name: "Sarah",
-      age: 28,
-      location: "New York, NY",
-      occupation: "Designer",
-      bio: "Coffee enthusiast, weekend hiker, and aspiring chef. Looking for someone to share adventures and good conversations with.",
-      image: "https://images.unsplash.com/photo-1494790108377-be9c29b29330?w=800&auto=format&fit=crop",
-      interests: ["Travel", "Cooking", "Photography", "Hiking"]
-    },
-    {
-      name: "Michael",
-      age: 31,
-      location: "San Francisco, CA",
-      occupation: "Software Engineer",
-      bio: "Tech geek by day, musician by night. Love exploring new restaurants and live music venues.",
-      image: "https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?w=800&auto=format&fit=crop",
-      interests: ["Music", "Tech", "Food", "Guitar"]
-    },
-    {
-      name: "Emma",
-      age: 26,
-      location: "Los Angeles, CA",
-      occupation: "Marketing Manager",
-      bio: "Beach lover, yoga instructor, and book nerd. Seeking genuine connections and meaningful conversations.",
-      image: "https://images.unsplash.com/photo-1438761681033-6461ffad8d80?w=800&auto=format&fit=crop",
-      interests: ["Yoga", "Reading", "Surfing", "Art"]
-    }
-  ];
-
   return (
     <div className="min-h-screen bg-background">
       <Navigation />
-      
+
       <Hero />
 
       {/* Discover Section */}
@@ -49,7 +19,8 @@ const Index = () => {
               Discover Amazing People
             </h2>
             <p className="text-xl text-muted-foreground max-w-2xl mx-auto">
-              Browse authentic profiles and connect with people who share your interests
+              Browse authentic profiles and connect with people who share your
+              interests
             </p>
           </div>
 
