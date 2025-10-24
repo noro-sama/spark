@@ -27,6 +27,16 @@ const ProfileNavigation = () => {
             <span>Spark</span>
           </div>
 
+          <div>
+            <Button
+              onClick={() => {
+                navigate("/dating-profiles");
+              }}
+            >
+              View Cards
+            </Button>
+          </div>
+
           {/* Desktop Navigation */}
           {/* <div className="hidden md:flex items-center gap-8">
             <a href="#features" className="text-muted-foreground hover:text-foreground transition-colors duration-200">
