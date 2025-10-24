@@ -43,7 +43,7 @@ const Navigation = () => {
 
           <div className="flex gap-2 px-4 pt-4">
             <Button
-              onClick={() => navigate("/profile")}
+              onClick={() => navigate("/signin")}
               className="rounded-full w-full"
             >
               Log In
@@ -86,7 +86,13 @@ const Navigation = () => {
               Pricing
             </a>
             <div className="flex flex-col gap-2 px-4 pt-4 border-t border-border">
-              <Button variant="ghost" className="rounded-full w-full">
+              <Button
+                variant="ghost"
+                className="rounded-full w-full"
+                onClick={() => {
+                  navigate("/signin");
+                }}
+              >
                 Log In
               </Button>
               <Button className="rounded-full w-full bg-primary hover:bg-primary/90 text-primary-foreground">
